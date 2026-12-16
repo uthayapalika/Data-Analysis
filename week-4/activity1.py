@@ -7,7 +7,7 @@ df = pd.read_csv('week-4/world_happiness_dataset.csv')
 # Check exact column names in terminal if you get a KeyError
 print(df.columns)
 
-# --- CHART 1: BAR CHART ---
+#  CHART 1: BAR CHART 
 df_sorted = df.sort_values(by='Happiness_Score', ascending=False)
 
 plt.figure(figsize=(10, 15))
