@@ -23,15 +23,15 @@ plt.show()  # Close this first window to make the second window pop up
 # --- CHART 2: SCATTER PLOT ---
 plt.figure(figsize=(10, 6))
 scatter = plt.scatter(
-    df['GDP_per_Capita'],              # Added quotes
-    df['Happiness_Score'],             # Added quotes
-    c=df['Healthy_Life_Expectancy'],   # Added quotes & fixed typo (check print(df.columns) if this errors)
+    df['GDP_per_Capita'],             
+    df['Happiness_Score'],            
+    c=df['Healthy_Life_Expectancy'],   
     cmap='viridis',
     alpha=0.8,
     edgecolors='black'
 )
 
-cbar = plt.colorbar(scatter)           # Changed plt2 -> plt
+cbar = plt.colorbar(scatter)          
 cbar.set_label('Life Expectancy')
 
 plt.title('Happiness Score vs. GDP per Capita (Colored by Life Expectancy)')
@@ -39,7 +39,7 @@ plt.xlabel('GDP per Capita')
 plt.ylabel('Happiness Score')
 plt.grid(True, linestyle='--', alpha=0.5)
 plt.tight_layout()
-plt.show()                             # Changed plt2 -> plt
+plt.show()                            
 
 corr_matrix = df.corr(numeric_only=True)
 cols = corr_matrix.columns
